@@ -16,9 +16,15 @@ namespace zd4_Vysotskiy
         bool isAnnuity;
         public Page1()
         {
-            InitializeComponent(); 
+            InitializeComponent();
 
             typePicker.SelectedIndex = 0;
+
+            percentSlider.Maximum = 30;
+            percentSlider.Minimum = 1;
+            percentSlider.Value = 5;
+
+            percentLabel.Text = $"{percentSlider.Value:F0}%";
 
             percentSlider.ValueChanged += (s, e) =>
             {
@@ -69,7 +75,7 @@ namespace zd4_Vysotskiy
                     return;
                 }
 
-                if (typePicker.SelectedIndex == 0) 
+                if (typePicker.SelectedIndex == 0)
                 {
                     double pow = Math.Pow(1 + percent, months);
                     double payment = sum * percent * pow / (pow - 1);
@@ -79,7 +85,7 @@ namespace zd4_Vysotskiy
                     totalLabel.Text = $"Общая сумма: {total:F2}";
                     overpayLabel.Text = $"Переплата: {total - sum:F2}";
                 }
-                else 
+                else
                 {
                     double principalPerMonth = sum / months;
                     double totalPayment = 0;

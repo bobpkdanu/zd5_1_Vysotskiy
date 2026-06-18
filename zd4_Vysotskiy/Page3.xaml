@@ -9,25 +9,35 @@
     </ContentPage.Resources>
 
     <ContentPage.Content>
-        <StackLayout VerticalOptions="Center" HorizontalOptions="Center" Padding="30">
+        <StackLayout Padding="30" Spacing="15">
+            <Label 
+            Text="Добро пожаловать"
+            FontSize="30"
+            HorizontalOptions="Center"/>
 
-            <Label StyleId="header" Text="Добро пожаловать!" />
-            <Label StyleId="subheader" Text="Войдите в систему" />
 
-            <Entry x:Name="surnameEntry" 
-                   Placeholder="Введите вашу фамилию" 
-                   Keyboard="Default"
-                   MaxLength="50" />
+            <Entry
+            x:Name="LoginEntry"
+            Placeholder="Введите логин"/>
 
-            <Label x:Name="errorLabel" 
-                   Text="" 
-                   IsVisible="False" 
-                   StyleClass="error" />
 
-            <Button StyleId="signin-button" 
-                    x:Name="signinButton" 
-                    Text="Sign in"
-                    Clicked="OnSignInClicked" />
+            <Entry
+            x:Name="PasswordEntry"
+            Placeholder="Введите пароль"
+            IsPassword="True"/>
+
+
+            <Label
+            x:Name="ErrorLabel"
+            TextColor="Red"
+            IsVisible="False"/>
+
+
+            <Button
+            Text="Sign in"
+            StyleId="signin-button"
+            Clicked="SignIn_Clicked"/>
+
 
         </StackLayout>
     </ContentPage.Content>

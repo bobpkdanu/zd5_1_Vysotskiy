@@ -14,14 +14,26 @@ namespace zd4_Vysotskiy
 {
     public partial class MainTabPage : TabbedPage
     {
-        //public static string Surname { get; set; }
-        public MainTabPage()
+        public static string Login { get; set; }
+        public MainTabPage(string login)
         {
             InitializeComponent();
-            //if (!string.IsNullOrEmpty(Surname))
-            //{
-            //    this.Title = $"Добро пожаловать, {Surname}";
-            //}
+
+            Login = login;
+
+            Title = $"Добро пожаловать, {Login}";
+
+
+            Children.Add(new Page1()
+            {
+                Title = "Кредиты"
+            });
+
+
+            Children.Add(new Page2()
+            {
+                Title = "Курсы валют"
+            });
         }
     }
 }

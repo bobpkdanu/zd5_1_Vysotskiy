@@ -6,9 +6,4 @@
     <TabbedPage.Resources>
         <StyleSheet Source="/style1.css" />
     </TabbedPage.Resources>
-    
-    <TabbedPage.Children>
-        <local:Page1 Title="Кредиты" />
-        <local:Page2 Title="Курсы валют" />
-    </TabbedPage.Children>
 </TabbedPage>

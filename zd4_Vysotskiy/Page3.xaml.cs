@@ -14,54 +14,45 @@ namespace zd4_Vysotskiy
     {
         public Page3()
         {
-            
             InitializeComponent();
-            surnameEntry.TextChanged += (s, e) => HideError();
-
         }
 
-        private void HideError()
+        private async void SignIn_Clicked(object sender, System.EventArgs e)
         {
-            errorLabel.IsVisible = false;
-            errorLabel.Text = "";
-        }
-
-        private void ShowError(string message)
-        {
-            errorLabel.Text = message;
-            errorLabel.IsVisible = true;
-        }
-
-        private void OnSignInClicked(object sender, EventArgs e)
-        {
-            if (string.IsNullOrWhiteSpace(surnameEntry.Text))
+            string login = LoginEntry.Text.Trim();
+            string password = PasswordEntry.Text.Trim();
+            if (string.IsNullOrEmpty(login))
             {
-                ShowError("Пожалуйста, введите вашу фамилию!");
+                ShowError("Введите логин");
+                LoginEntry.Focus();
                 return;
             }
-
-            if (surnameEntry.Text.Trim().Length < 2)
+            if (string.IsNullOrEmpty(password))
             {
-                ShowError("Фамилия должна содержать минимум 2 символа!");
+                ShowError("Введите пароль");
+                PasswordEntry.Focus();
                 return;
             }
-
-            string surname = surnameEntry.Text.Trim();
-            foreach (char c in surname)
+            if (password.Length < 8)
             {
-                if (!char.IsLetter(c) && c != ' ' && c != '-')
-                {
-                    ShowError("Фамилия должна содержать только буквы, пробелы и дефис!");
-                    return;
-                }
+                ShowError("Пароль должен быть минимум 8 символов");
+
+                PasswordEntry.Focus();
+                return;
             }
+            ErrorLabel.IsVisible = false;
 
+            MainTabPage.Login = login;
 
-            MainTabPage.Surname = surname;
-
-            var mainPage = new MainTabPage();
-
-            Application.Current.MainPage = mainPage;
+            await Navigation.PushAsync(new MainTabPage(login));
         }
+        void ShowError(string text)
+        {
+            ErrorLabel.Text = text;
+            ErrorLabel.IsVisible = true;
+        }
+
     }
 }
+
+

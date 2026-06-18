@@ -23,7 +23,7 @@
             </Picker>
 
             <Label x:Name="percentTitleLabel" Text="Процентная ставка" />
-            <Slider x:Name="percentSlider" Value="5" Minimum="1" Maximum="30"  />
+            <Slider x:Name="percentSlider"/>
             <Label x:Name="percentLabel" Text="5%" />
 
             <Label x:Name="payLabel" StyleId="result-label" Text="Ежемесячный платеж:" />

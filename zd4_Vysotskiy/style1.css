@@ -1,12 +1,12 @@
-﻿^contentpage {
+﻿ContentPage {
     background-color: lavender;
 }
 
-stacklayout {
+StackLayout {
     padding: 20;
 }
 
-label {
+Label {
     font-size: 16;
     color: forestgreen;
 }
@@ -14,7 +14,7 @@ label {
 #header {
     font-size: 28;
     font-weight: bold;
-    color: slateblue;
+    color: black;
     margin-bottom: 20;
     text-align: center;
 }
@@ -26,16 +26,17 @@ label {
     text-align: center;
 }
 
-entry {
+Entry {
     background-color: white;
     border-color: cornflowerblue;
     border-width: 1;
     padding: 10;
     margin-bottom: 10;
     font-size: 16;
+    color: black;
 }
 
-button {
+Button {
     background-color: blanchedalmond;
     color: white;
     font-size: 18;
@@ -49,12 +50,12 @@ button {
     background-color: palegoldenrod;
 }
 
-picker {
+Picker {
     background-color: white;
     margin-bottom: 10;
 }
 
-slider {
+Slider {
     margin: 10 0;
 }
 
@@ -81,7 +82,7 @@ slider {
     border-radius: 10;
 }
 
-datepicker {
+DatePicker {
     background-color: white;
     padding: 10;
 }
