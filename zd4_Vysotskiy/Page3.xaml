@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zd4_Vysotskiy.Page3"
+             Title="Добро пожаловать">
+
+    <ContentPage.Resources>
+        <StyleSheet Source="/style1.css" />
+    </ContentPage.Resources>
+
+    <ContentPage.Content>
+        <StackLayout VerticalOptions="Center" HorizontalOptions="Center" Padding="30">
+
+            <Label StyleId="header" Text="Добро пожаловать!" />
+            <Label StyleId="subheader" Text="Войдите в систему" />
+
+            <Entry x:Name="surnameEntry" 
+                   Placeholder="Введите вашу фамилию" 
+                   Keyboard="Default"
+                   MaxLength="50" />
+
+            <Label x:Name="errorLabel" 
+                   Text="" 
+                   IsVisible="False" 
+                   StyleClass="error" />
+
+            <Button StyleId="signin-button" 
+                    x:Name="signinButton" 
+                    Text="Sign in"
+                    Clicked="OnSignInClicked" />
+
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>

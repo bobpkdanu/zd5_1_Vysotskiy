@@ -1,0 +1,87 @@
+﻿^contentpage {
+    background-color: lavender;
+}
+
+stacklayout {
+    padding: 20;
+}
+
+label {
+    font-size: 16;
+    color: forestgreen;
+}
+
+#header {
+    font-size: 28;
+    font-weight: bold;
+    color: slateblue;
+    margin-bottom: 20;
+    text-align: center;
+}
+
+#subheader {
+    font-size: 18;
+    color: teal;
+    margin-bottom: 15;
+    text-align: center;
+}
+
+entry {
+    background-color: white;
+    border-color: cornflowerblue;
+    border-width: 1;
+    padding: 10;
+    margin-bottom: 10;
+    font-size: 16;
+}
+
+button {
+    background-color: blanchedalmond;
+    color: white;
+    font-size: 18;
+    font-weight: bold;
+    padding: 12;
+    margin-top: 10;
+    border-radius: 5;
+}
+
+#signin-button {
+    background-color: palegoldenrod;
+}
+
+picker {
+    background-color: white;
+    margin-bottom: 10;
+}
+
+slider {
+    margin: 10 0;
+}
+
+.error {
+    color: red;
+    font-size: 14;
+}
+
+.success {
+    color: lawngreen;
+    font-size: 14;
+}
+
+#result-label {
+    font-size: 18;
+    font-weight: bold;
+    margin-top: 5;
+}
+
+.currency-card {
+    background-color: white;
+    padding: 15;
+    margin: 5 0;
+    border-radius: 10;
+}
+
+datepicker {
+    background-color: white;
+    padding: 10;
+}
